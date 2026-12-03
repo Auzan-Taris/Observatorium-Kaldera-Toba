@@ -1,0 +1,1936 @@
+{
+  "type": "FeatureCollection",
+  "name": "stasiun_pantau_toba",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-01",
+        "osm_id": "node/544601435",
+        "osm_url": "https://www.openstreetmap.org/node/544601435",
+        "nama": "Kabupaten Humbang Hasundutan (Dolok Sanggul)",
+        "kategori": "Pos Pemantauan Kabupaten DTA",
+        "kabupaten": "Kab. Humbang Hasundutan",
+        "strata": "dataran_tinggi",
+        "lon": 98.750008,
+        "lat": 2.260108,
+        "x_utm47": 472203.556,
+        "y_utm47": 249813.534,
+        "x_utm48": -196317.524,
+        "y_utm48": 251313.393,
+        "x_epsg6933": 9520044.584,
+        "y_epsg6933": 290440.475,
+        "elevasi_mdpl": 1401.0,
+        "x_ref_utm47": 472203.759,
+        "y_ref_utm47": 249813.294,
+        "dx_m": -0.203,
+        "dy_m": 0.24,
+        "dz_m": 0.37,
+        "error_radial_m": 0.314,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Baseline tutupan pohon 2000: ~220.000 ha (87%); kehilangan tutupan pohon ~38.000 ha (-17%)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.750008,
+          2.260108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-02",
+        "osm_id": "node/1308298971",
+        "osm_url": "https://www.openstreetmap.org/node/1308298971",
+        "nama": "Kabupaten Karo / Simalungun Hulu (Saribu Dolok)",
+        "kategori": "Pos Pemantauan Kabupaten DTA",
+        "kabupaten": "Kab. Karo / Simalungun Hulu",
+        "strata": "dataran_tinggi",
+        "lon": 98.61151,
+        "lat": 2.938792,
+        "x_utm47": 456826.93,
+        "y_utm47": 324835.178,
+        "x_utm48": -211428.109,
+        "y_utm48": 326867.555,
+        "x_epsg6933": 9506692.614,
+        "y_epsg6933": 377588.698,
+        "elevasi_mdpl": 1412.0,
+        "x_ref_utm47": 456827.582,
+        "y_ref_utm47": 324835.314,
+        "dx_m": -0.652,
+        "dy_m": -0.136,
+        "dz_m": 0.019,
+        "error_radial_m": 0.666,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Zona hulu utara Daerah Tangkapan Air Danau Toba, tekanan lahan pertanian kering"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.61151,
+          2.938792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-03",
+        "osm_id": "node/1308373796",
+        "osm_url": "https://www.openstreetmap.org/node/1308373796",
+        "nama": "Kabupaten Dairi (Sidikalang)",
+        "kategori": "Pos Pemantauan Kabupaten DTA",
+        "kabupaten": "Kab. Dairi",
+        "strata": "pesisir_kaldera",
+        "lon": 98.298516,
+        "lat": 2.758479,
+        "x_utm47": 422030.285,
+        "y_utm47": 304920.147,
+        "x_utm48": -246556.753,
+        "y_utm48": 307005.665,
+        "x_epsg6933": 9476518.269,
+        "y_epsg6933": 354439.792,
+        "elevasi_mdpl": 1034.0,
+        "x_ref_utm47": 422029.763,
+        "y_ref_utm47": 304919.992,
+        "dx_m": 0.522,
+        "dy_m": 0.155,
+        "dz_m": -0.637,
+        "error_radial_m": 0.545,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Hutan alam 2020: ~60.000 ha (>30% wilayah); kehilangan hutan primer lembab ~7.500 ha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.298516,
+          2.758479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-04",
+        "osm_id": "node/1308406074",
+        "osm_url": "https://www.openstreetmap.org/node/1308406074",
+        "nama": "Kabupaten Simalungun (Parapat)",
+        "kategori": "Pos Pemantauan Kabupaten DTA",
+        "kabupaten": "Kab. Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 98.93918,
+        "lat": 2.661759,
+        "x_utm47": 493239.508,
+        "y_utm47": 294206.636,
+        "x_utm48": -174957.704,
+        "y_utm48": 295869.042,
+        "x_epsg6933": 9538281.806,
+        "y_epsg6933": 342021.245,
+        "elevasi_mdpl": 971.0,
+        "x_ref_utm47": 493239.154,
+        "y_ref_utm47": 294207.127,
+        "dx_m": 0.354,
+        "dy_m": -0.491,
+        "dz_m": -0.371,
+        "error_radial_m": 0.605,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Baseline tutupan pohon 2000: ~320.000 ha; hutan alam tersisa 2020: ~52.000 ha (12% wilayah)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.93918,
+          2.661759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-05",
+        "osm_id": "node/4397548378",
+        "osm_url": "https://www.openstreetmap.org/node/4397548378",
+        "nama": "Kabupaten Toba (Balige)",
+        "kategori": "Pos Pemantauan Kabupaten DTA",
+        "kabupaten": "Kab. Toba",
+        "strata": "pesisir_kaldera",
+        "lon": 99.066762,
+        "lat": 2.333495,
+        "x_utm47": 507422.822,
+        "y_utm47": 257922.918,
+        "x_utm48": -160863.234,
+        "y_utm48": 259319.75,
+        "x_epsg6933": 9550581.414,
+        "y_epsg6933": 299866.11,
+        "elevasi_mdpl": 916.0,
+        "x_ref_utm47": 507422.282,
+        "y_ref_utm47": 257922.589,
+        "dx_m": 0.54,
+        "dy_m": 0.329,
+        "dz_m": -0.258,
+        "error_radial_m": 0.632,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Net tree cover change (2000-2020): -6.700 ha (-3,9%); dominasi tutupan hutan awal 86%"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.066762,
+          2.333495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-06",
+        "osm_id": "node/5692007659",
+        "osm_url": "https://www.openstreetmap.org/node/5692007659",
+        "nama": "Kabupaten Samosir (Pangururan)",
+        "kategori": "Pos Pemantauan Kabupaten DTA",
+        "kabupaten": "Kab. Samosir",
+        "strata": "pesisir_kaldera",
+        "lon": 98.695933,
+        "lat": 2.607456,
+        "x_utm47": 466199.593,
+        "y_utm47": 288208.309,
+        "x_utm48": -202185.239,
+        "y_utm48": 289967.021,
+        "x_epsg6933": 9514831.456,
+        "y_epsg6933": 335048.479,
+        "elevasi_mdpl": 911.0,
+        "x_ref_utm47": 466199.452,
+        "y_ref_utm47": 288207.63,
+        "dx_m": 0.141,
+        "dy_m": 0.679,
+        "dz_m": -0.433,
+        "error_radial_m": 0.693,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Hutan alam 2020: ~25.000 ha (20% wilayah); kehilangan hutan primer lembab 5.800 ha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.695933,
+          2.607456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-07",
+        "osm_id": "node/5692007667",
+        "osm_url": "https://www.openstreetmap.org/node/5692007667",
+        "nama": "Kabupaten Tapanuli Utara (Siborong-Borong)",
+        "kategori": "Pos Pemantauan Kabupaten DTA",
+        "kabupaten": "Kab. Tapanuli Utara",
+        "strata": "lereng_menengah",
+        "lon": 98.976235,
+        "lat": 2.212975,
+        "x_utm47": 497357.509,
+        "y_utm47": 244601.471,
+        "x_utm48": -171039.629,
+        "y_utm48": 245967.385,
+        "x_epsg6933": 9541854.112,
+        "y_epsg6933": 284386.583,
+        "elevasi_mdpl": 1276.0,
+        "x_ref_utm47": 497357.961,
+        "y_ref_utm47": 244601.473,
+        "dx_m": -0.452,
+        "dy_m": -0.002,
+        "dz_m": -0.059,
+        "error_radial_m": 0.452,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Koridor tangkapan air selatan DTA Toba & dataran tinggi berombak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.976235,
+          2.212975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-08",
+        "osm_id": "node/659651143",
+        "osm_url": "https://www.openstreetmap.org/node/659651143",
+        "nama": "Tiga Raja Harbor",
+        "kategori": "Pelabuhan & Dermaga",
+        "kabupaten": "Kabupaten Samosir",
+        "strata": "pesisir_kaldera",
+        "lon": 98.930353,
+        "lat": 2.660992,
+        "x_utm47": 492258.332,
+        "y_utm47": 294121.909,
+        "x_utm48": -175944.833,
+        "y_utm48": 295788.653,
+        "x_epsg6933": 9537430.835,
+        "y_epsg6933": 341922.761,
+        "elevasi_mdpl": 901.0,
+        "x_ref_utm47": 492258.547,
+        "y_ref_utm47": 294121.476,
+        "dx_m": -0.215,
+        "dy_m": 0.433,
+        "dz_m": -0.484,
+        "error_radial_m": 0.483,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Samosir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.930353,
+          2.660992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-09",
+        "osm_id": "node/1070157172",
+        "osm_url": "https://www.openstreetmap.org/node/1070157172",
+        "nama": "Dolok Aeknibaru",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Humbang Hasundutan",
+        "strata": "pesisir_kaldera",
+        "lon": 99.1149,
+        "lat": 2.6754,
+        "x_utm47": 512771.659,
+        "y_utm47": 295714.84,
+        "x_utm48": -155311.267,
+        "y_utm48": 297289.392,
+        "x_epsg6933": 9555222.182,
+        "y_epsg6933": 343772.767,
+        "elevasi_mdpl": 987.0,
+        "x_ref_utm47": 512770.868,
+        "y_ref_utm47": 295714.654,
+        "dx_m": 0.791,
+        "dy_m": 0.186,
+        "dz_m": 0.052,
+        "error_radial_m": 0.813,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Humbang Hasundutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1149,
+          2.6754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-10",
+        "osm_id": "node/1070176514",
+        "osm_url": "https://www.openstreetmap.org/node/1070176514",
+        "nama": "Dolok Batuloting",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Humbang Hasundutan",
+        "strata": "dataran_tinggi",
+        "lon": 99.0211,
+        "lat": 2.6622,
+        "x_utm47": 502345.385,
+        "y_utm47": 294255.234,
+        "x_utm48": -165800.977,
+        "y_utm48": 295873.208,
+        "x_epsg6933": 9546179.346,
+        "y_epsg6933": 342077.87,
+        "elevasi_mdpl": 1812.0,
+        "x_ref_utm47": 502345.416,
+        "y_ref_utm47": 294254.879,
+        "dx_m": -0.031,
+        "dy_m": 0.355,
+        "dz_m": -0.571,
+        "error_radial_m": 0.356,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Humbang Hasundutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0211,
+          2.6622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-11",
+        "osm_id": "node/1070163333",
+        "osm_url": "https://www.openstreetmap.org/node/1070163333",
+        "nama": "Dolok Batumardinding",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.0136,
+        "lat": 2.591,
+        "x_utm47": 501511.803,
+        "y_utm47": 286385.317,
+        "x_utm48": -166677.251,
+        "y_utm48": 287964.122,
+        "x_epsg6933": 9545456.304,
+        "y_epsg6933": 332935.39,
+        "elevasi_mdpl": 1217.0,
+        "x_ref_utm47": 501512.003,
+        "y_ref_utm47": 286385.009,
+        "dx_m": -0.2,
+        "dy_m": 0.308,
+        "dz_m": -0.583,
+        "error_radial_m": 0.367,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0136,
+          2.591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-12",
+        "osm_id": "node/1070170529",
+        "osm_url": "https://www.openstreetmap.org/node/1070170529",
+        "nama": "Dolok Pagordang",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.053,
+        "lat": 2.4123,
+        "x_utm47": 505892.382,
+        "y_utm47": 266633.326,
+        "x_utm48": -162363.852,
+        "y_utm48": 268084.026,
+        "x_epsg6933": 9549254.681,
+        "y_epsg6933": 309987.072,
+        "elevasi_mdpl": 1104.0,
+        "x_ref_utm47": 505892.32,
+        "y_ref_utm47": 266632.861,
+        "dx_m": 0.062,
+        "dy_m": 0.465,
+        "dz_m": 0.271,
+        "error_radial_m": 0.469,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.053,
+          2.4123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-13",
+        "osm_id": "node/1070178405",
+        "osm_url": "https://www.openstreetmap.org/node/1070178405",
+        "nama": "Dolok Pangulubao",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.0655,
+        "lat": 2.598,
+        "x_utm47": 507281.07,
+        "y_utm47": 287159.224,
+        "x_utm48": -160872.842,
+        "y_utm48": 288714.648,
+        "x_epsg6933": 9550459.75,
+        "y_epsg6933": 333834.252,
+        "elevasi_mdpl": 2132.0,
+        "x_ref_utm47": 507280.658,
+        "y_ref_utm47": 287159.462,
+        "dx_m": 0.412,
+        "dy_m": -0.238,
+        "dz_m": 0.532,
+        "error_radial_m": 0.476,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0655,
+          2.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-14",
+        "osm_id": "node/1070182823",
+        "osm_url": "https://www.openstreetmap.org/node/1070182823",
+        "nama": "Dolok Pargaolan",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.1569,
+        "lat": 2.5392,
+        "x_utm47": 517442.036,
+        "y_utm47": 280660.795,
+        "x_utm48": -150688.618,
+        "y_utm48": 282133.556,
+        "x_epsg6933": 9559271.213,
+        "y_epsg6933": 326283.655,
+        "elevasi_mdpl": 1813.0,
+        "x_ref_utm47": 517442.336,
+        "y_ref_utm47": 280660.226,
+        "dx_m": -0.3,
+        "dy_m": 0.569,
+        "dz_m": 0.638,
+        "error_radial_m": 0.643,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1569,
+          2.5392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-15",
+        "osm_id": "node/1070169752",
+        "osm_url": "https://www.openstreetmap.org/node/1070169752",
+        "nama": "Dolok Parjobajoba",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.1108,
+        "lat": 2.5681,
+        "x_utm47": 512316.974,
+        "y_utm47": 283854.653,
+        "x_utm48": -155825.684,
+        "y_utm48": 285368.386,
+        "x_epsg6933": 9554826.92,
+        "y_epsg6933": 329994.791,
+        "elevasi_mdpl": 1892.0,
+        "x_ref_utm47": 512317.359,
+        "y_ref_utm47": 283855.069,
+        "dx_m": -0.385,
+        "dy_m": -0.416,
+        "dz_m": -0.395,
+        "error_radial_m": 0.567,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1108,
+          2.5681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-16",
+        "osm_id": "node/1070196445",
+        "osm_url": "https://www.openstreetmap.org/node/1070196445",
+        "nama": "Dolok Parparean",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.0353,
+        "lat": 2.6271,
+        "x_utm47": 503923.906,
+        "y_utm47": 290375.582,
+        "x_utm48": -164232.74,
+        "y_utm48": 291964.638,
+        "x_epsg6933": 9547548.304,
+        "y_epsg6933": 337570.898,
+        "elevasi_mdpl": 1878.0,
+        "x_ref_utm47": 503924.105,
+        "y_ref_utm47": 290375.837,
+        "dx_m": -0.199,
+        "dy_m": -0.255,
+        "dz_m": 0.506,
+        "error_radial_m": 0.323,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0353,
+          2.6271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-17",
+        "osm_id": "node/1070186392",
+        "osm_url": "https://www.openstreetmap.org/node/1070186392",
+        "nama": "Dolok Siahap",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.0231,
+        "lat": 2.5296,
+        "x_utm47": 502567.964,
+        "y_utm47": 279598.651,
+        "x_utm48": -165647.332,
+        "y_utm48": 281135.215,
+        "x_epsg6933": 9546372.157,
+        "y_epsg6933": 325050.871,
+        "elevasi_mdpl": 1197.0,
+        "x_ref_utm47": 502568.305,
+        "y_ref_utm47": 279598.38,
+        "dx_m": -0.341,
+        "dy_m": 0.271,
+        "dz_m": -0.605,
+        "error_radial_m": 0.436,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0231,
+          2.5296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-18",
+        "osm_id": "node/1070189894",
+        "osm_url": "https://www.openstreetmap.org/node/1070189894",
+        "nama": "Dolok Siantar",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Karo",
+        "strata": "dataran_tinggi",
+        "lon": 98.520117,
+        "lat": 2.82314,
+        "x_utm47": 446664.788,
+        "y_utm47": 312055.33,
+        "x_utm48": -221722.501,
+        "y_utm48": 314060.982,
+        "x_epsg6933": 9497881.825,
+        "y_epsg6933": 362741.503,
+        "elevasi_mdpl": 1444.0,
+        "x_ref_utm47": 446663.994,
+        "y_ref_utm47": 312055.664,
+        "dx_m": 0.794,
+        "dy_m": -0.334,
+        "dz_m": -0.139,
+        "error_radial_m": 0.861,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Karo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.520117,
+          2.82314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-19",
+        "osm_id": "node/1070163439",
+        "osm_url": "https://www.openstreetmap.org/node/1070163439",
+        "nama": "Dolok Sibaulangit",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.0604,
+        "lat": 2.4335,
+        "x_utm47": 506714.988,
+        "y_utm47": 268976.641,
+        "x_utm48": -161526.319,
+        "y_utm48": 270436.368,
+        "x_epsg6933": 9549968.082,
+        "y_epsg6933": 312709.698,
+        "elevasi_mdpl": 1218.0,
+        "x_ref_utm47": 506714.726,
+        "y_ref_utm47": 268976.853,
+        "dx_m": 0.262,
+        "dy_m": -0.212,
+        "dz_m": -0.383,
+        "error_radial_m": 0.337,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0604,
+          2.4335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-20",
+        "osm_id": "node/1070196957",
+        "osm_url": "https://www.openstreetmap.org/node/1070196957",
+        "nama": "Dolok Sigulatti",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.1733,
+        "lat": 2.5028,
+        "x_utm47": 519265.708,
+        "y_utm47": 276637.638,
+        "x_utm48": -148874.121,
+        "y_utm48": 278080.932,
+        "x_epsg6933": 9560852.264,
+        "y_epsg6933": 321609.302,
+        "elevasi_mdpl": 1751.0,
+        "x_ref_utm47": 519265.642,
+        "y_ref_utm47": 276636.982,
+        "dx_m": 0.066,
+        "dy_m": 0.656,
+        "dz_m": 0.105,
+        "error_radial_m": 0.659,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1733,
+          2.5028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-21",
+        "osm_id": "node/1070185145",
+        "osm_url": "https://www.openstreetmap.org/node/1070185145",
+        "nama": "Dolok Sigunilombu",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.1446,
+        "lat": 2.5526,
+        "x_utm47": 516074.518,
+        "y_utm47": 282141.773,
+        "x_utm48": -152056.358,
+        "y_utm48": 283628.717,
+        "x_epsg6933": 9558085.426,
+        "y_epsg6933": 328004.4,
+        "elevasi_mdpl": 1654.0,
+        "x_ref_utm47": 516074.91,
+        "y_ref_utm47": 282141.901,
+        "dx_m": -0.392,
+        "dy_m": -0.128,
+        "dz_m": 0.097,
+        "error_radial_m": 0.412,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1446,
+          2.5526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-22",
+        "osm_id": "node/1070163035",
+        "osm_url": "https://www.openstreetmap.org/node/1070163035",
+        "nama": "Dolok Simanuk",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.050615,
+        "lat": 2.519466,
+        "x_utm47": 505626.775,
+        "y_utm47": 278478.604,
+        "x_utm48": -162577.047,
+        "y_utm48": 279994.819,
+        "x_epsg6933": 9549024.754,
+        "y_epsg6933": 323749.504,
+        "elevasi_mdpl": 1091.0,
+        "x_ref_utm47": 505626.131,
+        "y_ref_utm47": 278478.698,
+        "dx_m": 0.644,
+        "dy_m": -0.094,
+        "dz_m": 0.409,
+        "error_radial_m": 0.651,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.050615,
+          2.519466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-23",
+        "osm_id": "node/1070191735",
+        "osm_url": "https://www.openstreetmap.org/node/1070191735",
+        "nama": "Dolok Simanukmanuk",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.1093,
+        "lat": 2.5757,
+        "x_utm47": 512150.156,
+        "y_utm47": 284694.686,
+        "x_utm48": -155989.407,
+        "y_utm48": 286213.678,
+        "x_epsg6933": 9554682.311,
+        "y_epsg6933": 330970.716,
+        "elevasi_mdpl": 1996.0,
+        "x_ref_utm47": 512149.828,
+        "y_ref_utm47": 284694.011,
+        "dx_m": 0.328,
+        "dy_m": 0.675,
+        "dz_m": 0.508,
+        "error_radial_m": 0.75,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1093,
+          2.5757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-24",
+        "osm_id": "node/1070161308",
+        "osm_url": "https://www.openstreetmap.org/node/1070161308",
+        "nama": "Dolok Simardalihan",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.064478,
+        "lat": 2.508445,
+        "x_utm47": 507167.96,
+        "y_utm47": 277260.496,
+        "x_utm48": -161033.159,
+        "y_utm48": 278762.969,
+        "x_epsg6933": 9550361.224,
+        "y_epsg6933": 322334.221,
+        "elevasi_mdpl": 1098.0,
+        "x_ref_utm47": 507167.244,
+        "y_ref_utm47": 277260.298,
+        "dx_m": 0.716,
+        "dy_m": 0.198,
+        "dz_m": 0.131,
+        "error_radial_m": 0.743,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.064478,
+          2.508445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-25",
+        "osm_id": "node/1070187851",
+        "osm_url": "https://www.openstreetmap.org/node/1070187851",
+        "nama": "Dolok Simarhambing",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.0083,
+        "lat": 2.6435,
+        "x_utm47": 500922.606,
+        "y_utm47": 292188.261,
+        "x_utm48": -167241.684,
+        "y_utm48": 293801.838,
+        "x_epsg6933": 9544945.355,
+        "y_epsg6933": 339676.736,
+        "elevasi_mdpl": 1674.0,
+        "x_ref_utm47": 500922.657,
+        "y_ref_utm47": 292188.626,
+        "dx_m": -0.051,
+        "dy_m": -0.365,
+        "dz_m": 0.093,
+        "error_radial_m": 0.369,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0083,
+          2.6435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-26",
+        "osm_id": "node/1070162760",
+        "osm_url": "https://www.openstreetmap.org/node/1070162760",
+        "nama": "Dolok Sinamir",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.1474,
+        "lat": 2.6277,
+        "x_utm47": 516384.817,
+        "y_utm47": 290442.812,
+        "x_utm48": -151704.802,
+        "y_utm48": 291971.876,
+        "x_epsg6933": 9558355.361,
+        "y_epsg6933": 337647.941,
+        "elevasi_mdpl": 1103.0,
+        "x_ref_utm47": 516385.209,
+        "y_ref_utm47": 290443.201,
+        "dx_m": -0.392,
+        "dy_m": -0.389,
+        "dz_m": 0.308,
+        "error_radial_m": 0.552,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1474,
+          2.6277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-27",
+        "osm_id": "node/1070190310",
+        "osm_url": "https://www.openstreetmap.org/node/1070190310",
+        "nama": "Dolok Singgalang",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Karo",
+        "strata": "dataran_tinggi",
+        "lon": 98.611619,
+        "lat": 2.960131,
+        "x_utm47": 456839.866,
+        "y_utm47": 327193.892,
+        "x_utm48": -211402.246,
+        "y_utm48": 329240.907,
+        "x_epsg6933": 9506703.122,
+        "y_epsg6933": 380327.993,
+        "elevasi_mdpl": 1839.0,
+        "x_ref_utm47": 456840.35,
+        "y_ref_utm47": 327193.627,
+        "dx_m": -0.484,
+        "dy_m": 0.265,
+        "dz_m": 0.329,
+        "error_radial_m": 0.552,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Karo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.611619,
+          2.960131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-28",
+        "osm_id": "node/1070181132",
+        "osm_url": "https://www.openstreetmap.org/node/1070181132",
+        "nama": "Dolok Sipalihutu",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.0079,
+        "lat": 2.3295,
+        "x_utm47": 500878.351,
+        "y_utm47": 257481.169,
+        "x_utm48": -167445.323,
+        "y_utm48": 258903.726,
+        "x_epsg6933": 9544906.793,
+        "y_epsg6933": 299353.016,
+        "elevasi_mdpl": 1224.0,
+        "x_ref_utm47": 500878.968,
+        "y_ref_utm47": 257481.241,
+        "dx_m": -0.617,
+        "dy_m": -0.072,
+        "dz_m": 0.048,
+        "error_radial_m": 0.621,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0079,
+          2.3295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-29",
+        "osm_id": "node/1070179514",
+        "osm_url": "https://www.openstreetmap.org/node/1070179514",
+        "nama": "Dolok Sirungguk",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.04037,
+        "lat": 2.545586,
+        "x_utm47": 504487.767,
+        "y_utm47": 281365.666,
+        "x_utm48": -163708.769,
+        "y_utm48": 282902.904,
+        "x_epsg6933": 9548037.08,
+        "y_epsg6933": 327103.707,
+        "elevasi_mdpl": 1209.0,
+        "x_ref_utm47": 504487.419,
+        "y_ref_utm47": 281365.989,
+        "dx_m": 0.348,
+        "dy_m": -0.323,
+        "dz_m": -0.017,
+        "error_radial_m": 0.475,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.04037,
+          2.545586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-30",
+        "osm_id": "node/1070164955",
+        "osm_url": "https://www.openstreetmap.org/node/1070164955",
+        "nama": "Dolok Sitompul",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.051559,
+        "lat": 2.533145,
+        "x_utm47": 505731.658,
+        "y_utm47": 279990.579,
+        "x_utm48": -162464.552,
+        "y_utm48": 281514.514,
+        "x_epsg6933": 9549115.761,
+        "y_epsg6933": 325506.103,
+        "elevasi_mdpl": 1091.0,
+        "x_ref_utm47": 505731.324,
+        "y_ref_utm47": 279990.074,
+        "dx_m": 0.334,
+        "dy_m": 0.505,
+        "dz_m": -0.302,
+        "error_radial_m": 0.605,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.051559,
+          2.533145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-31",
+        "osm_id": "node/1070162679",
+        "osm_url": "https://www.openstreetmap.org/node/1070162679",
+        "nama": "Dolok Tolong",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.0259,
+        "lat": 2.3234,
+        "x_utm47": 502879.668,
+        "y_utm47": 256806.949,
+        "x_utm48": -165435.899,
+        "y_utm48": 258217.214,
+        "x_epsg6933": 9546642.092,
+        "y_epsg6933": 298569.564,
+        "elevasi_mdpl": 1494.0,
+        "x_ref_utm47": 502879.126,
+        "y_ref_utm47": 256806.526,
+        "dx_m": 0.542,
+        "dy_m": 0.423,
+        "dz_m": -0.102,
+        "error_radial_m": 0.688,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0259,
+          2.3234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-32",
+        "osm_id": "node/1070188342",
+        "osm_url": "https://www.openstreetmap.org/node/1070188342",
+        "nama": "Dolok Turmatutung",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.1779,
+        "lat": 2.5837,
+        "x_utm47": 519775.859,
+        "y_utm47": 285579.807,
+        "x_utm48": -148319.408,
+        "y_utm48": 287067.195,
+        "x_epsg6933": 9561295.729,
+        "y_epsg6933": 331997.999,
+        "elevasi_mdpl": 1684.0,
+        "x_ref_utm47": 519775.428,
+        "y_ref_utm47": 285580.234,
+        "dx_m": 0.431,
+        "dy_m": -0.427,
+        "dz_m": -0.139,
+        "error_radial_m": 0.607,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1779,
+          2.5837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-33",
+        "osm_id": "node/1070173565",
+        "osm_url": "https://www.openstreetmap.org/node/1070173565",
+        "nama": "Gunung Sibuatan",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Karo",
+        "strata": "dataran_tinggi",
+        "lon": 98.429637,
+        "lat": 2.917721,
+        "x_utm47": 436613.555,
+        "y_utm47": 322514.694,
+        "x_utm48": -231783.506,
+        "y_utm48": 324641.548,
+        "x_epsg6933": 9489159.055,
+        "y_epsg6933": 374883.753,
+        "elevasi_mdpl": 2403.0,
+        "x_ref_utm47": 436613.062,
+        "y_ref_utm47": 322514.681,
+        "dx_m": 0.493,
+        "dy_m": 0.013,
+        "dz_m": -0.156,
+        "error_radial_m": 0.493,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Karo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.429637,
+          2.917721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-34",
+        "osm_id": "node/1070155173",
+        "osm_url": "https://www.openstreetmap.org/node/1070155173",
+        "nama": "Sijongjongi",
+        "kategori": "Puncak & Pandang Kaldera",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "dataran_tinggi",
+        "lon": 99.1767,
+        "lat": 2.5535,
+        "x_utm47": 519642.924,
+        "y_utm47": 282241.698,
+        "x_utm48": -148468.834,
+        "y_utm48": 283712.374,
+        "x_epsg6933": 9561180.042,
+        "y_epsg6933": 328119.971,
+        "elevasi_mdpl": 1843.0,
+        "x_ref_utm47": 519643.326,
+        "y_ref_utm47": 282241.76,
+        "dx_m": -0.402,
+        "dy_m": -0.062,
+        "dz_m": -0.491,
+        "error_radial_m": 0.407,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1767,
+          2.5535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-35",
+        "osm_id": "node/1308349185",
+        "osm_url": "https://www.openstreetmap.org/node/1308349185",
+        "nama": "Aek Bolon Jae",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "pesisir_kaldera",
+        "lon": 99.059227,
+        "lat": 2.303815,
+        "x_utm47": 506585.192,
+        "y_utm47": 254642.293,
+        "x_utm48": -161719.42,
+        "y_utm48": 256024.956,
+        "x_epsg6933": 9549854.998,
+        "y_epsg6933": 296054.147,
+        "elevasi_mdpl": 959.0,
+        "x_ref_utm47": 506585.24,
+        "y_ref_utm47": 254642.059,
+        "dx_m": -0.048,
+        "dy_m": 0.234,
+        "dz_m": -0.612,
+        "error_radial_m": 0.239,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.059227,
+          2.303815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-36",
+        "osm_id": "node/1308305961",
+        "osm_url": "https://www.openstreetmap.org/node/1308305961",
+        "nama": "Aek Nauli",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Samosir",
+        "strata": "lereng_menengah",
+        "lon": 98.719712,
+        "lat": 2.644784,
+        "x_utm47": 468843.839,
+        "y_utm47": 292333.698,
+        "x_utm48": -199504.96,
+        "y_utm48": 294104.607,
+        "x_epsg6933": 9517123.883,
+        "y_epsg6933": 339841.606,
+        "elevasi_mdpl": 1139.0,
+        "x_ref_utm47": 468844.373,
+        "y_ref_utm47": 292333.875,
+        "dx_m": -0.534,
+        "dy_m": -0.177,
+        "dz_m": -0.351,
+        "error_radial_m": 0.563,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Samosir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.719712,
+          2.644784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-37",
+        "osm_id": "node/1308361096",
+        "osm_url": "https://www.openstreetmap.org/node/1308361096",
+        "nama": "Aeknatolijulu",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "lereng_menengah",
+        "lon": 99.016481,
+        "lat": 2.600529,
+        "x_utm47": 501832.047,
+        "y_utm47": 287438.583,
+        "x_utm48": -166350.206,
+        "y_utm48": 289021.643,
+        "x_epsg6933": 9545734.049,
+        "y_epsg6933": 334158.997,
+        "elevasi_mdpl": 1224.0,
+        "x_ref_utm47": 501831.946,
+        "y_ref_utm47": 287437.996,
+        "dx_m": 0.101,
+        "dy_m": 0.587,
+        "dz_m": -0.463,
+        "error_radial_m": 0.596,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.016481,
+          2.600529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-38",
+        "osm_id": "node/1308326409",
+        "osm_url": "https://www.openstreetmap.org/node/1308326409",
+        "nama": "Ambarisan",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 98.901573,
+        "lat": 2.881161,
+        "x_utm47": 489061.286,
+        "y_utm47": 318458.024,
+        "x_utm48": -179035.632,
+        "y_utm48": 320279.224,
+        "x_epsg6933": 9534656.285,
+        "y_epsg6933": 370190.322,
+        "elevasi_mdpl": 884.0,
+        "x_ref_utm47": 489061.659,
+        "y_ref_utm47": 318458.221,
+        "dx_m": -0.373,
+        "dy_m": -0.197,
+        "dz_m": -0.07,
+        "error_radial_m": 0.422,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Simalungun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.901573,
+          2.881161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-39",
+        "osm_id": "node/1308314754",
+        "osm_url": "https://www.openstreetmap.org/node/1308314754",
+        "nama": "Amborgang",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "pesisir_kaldera",
+        "lon": 99.091124,
+        "lat": 2.488293,
+        "x_utm47": 510130.327,
+        "y_utm47": 275033.225,
+        "x_utm48": -158065.112,
+        "y_utm48": 276510.07,
+        "x_epsg6933": 9552930.045,
+        "y_epsg6933": 319746.331,
+        "elevasi_mdpl": 1015.0,
+        "x_ref_utm47": 510129.871,
+        "y_ref_utm47": 275033.658,
+        "dx_m": 0.456,
+        "dy_m": -0.433,
+        "dz_m": -0.456,
+        "error_radial_m": 0.629,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.091124,
+          2.488293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-40",
+        "osm_id": "node/1308320121",
+        "osm_url": "https://www.openstreetmap.org/node/1308320121",
+        "nama": "Aritonang",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Tapanuli Utara",
+        "strata": "pesisir_kaldera",
+        "lon": 98.939698,
+        "lat": 2.333444,
+        "x_utm47": 493295.423,
+        "y_utm47": 257917.248,
+        "x_utm48": -175068.655,
+        "y_utm48": 259374.843,
+        "x_epsg6933": 9538331.744,
+        "y_epsg6933": 299859.56,
+        "elevasi_mdpl": 965.0,
+        "x_ref_utm47": 493294.867,
+        "y_ref_utm47": 257917.535,
+        "dx_m": 0.556,
+        "dy_m": -0.287,
+        "dz_m": 0.266,
+        "error_radial_m": 0.626,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Tapanuli Utara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.939698,
+          2.333444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-41",
+        "osm_id": "node/1308301668",
+        "osm_url": "https://www.openstreetmap.org/node/1308301668",
+        "nama": "Bah Butong Dua",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 98.921032,
+        "lat": 2.838167,
+        "x_utm47": 491223.542,
+        "y_utm47": 313705.604,
+        "x_utm48": -176886.157,
+        "y_utm48": 315488.394,
+        "x_epsg6933": 9536532.239,
+        "y_epsg6933": 364670.727,
+        "elevasi_mdpl": 910.0,
+        "x_ref_utm47": 491223.028,
+        "y_ref_utm47": 313705.992,
+        "dx_m": 0.514,
+        "dy_m": -0.388,
+        "dz_m": 0.527,
+        "error_radial_m": 0.644,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Simalungun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.921032,
+          2.838167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-42",
+        "osm_id": "node/1308340632",
+        "osm_url": "https://www.openstreetmap.org/node/1308340632",
+        "nama": "Bah Butong Satu",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 98.91048,
+        "lat": 2.844322,
+        "x_utm47": 490050.851,
+        "y_utm47": 314386.02,
+        "x_utm48": -178061.937,
+        "y_utm48": 316178.816,
+        "x_epsg6933": 9535514.968,
+        "y_epsg6933": 365460.922,
+        "elevasi_mdpl": 918.0,
+        "x_ref_utm47": 490051.264,
+        "y_ref_utm47": 314386.449,
+        "dx_m": -0.413,
+        "dy_m": -0.429,
+        "dz_m": -0.188,
+        "error_radial_m": 0.595,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Simalungun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.91048,
+          2.844322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-43",
+        "osm_id": "node/1308309802",
+        "osm_url": "https://www.openstreetmap.org/node/1308309802",
+        "nama": "Bah Kisat",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 99.159443,
+        "lat": 2.868235,
+        "x_utm47": 517719.959,
+        "y_utm47": 317030.039,
+        "x_utm48": -150228.023,
+        "y_utm48": 318691.546,
+        "x_epsg6933": 9559516.373,
+        "y_epsg6933": 368530.896,
+        "elevasi_mdpl": 299.0,
+        "x_ref_utm47": 517719.611,
+        "y_ref_utm47": 317030.676,
+        "dx_m": 0.348,
+        "dy_m": -0.637,
+        "dz_m": -0.118,
+        "error_radial_m": 0.726,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Simalungun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.159443,
+          2.868235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-44",
+        "osm_id": "node/1308294026",
+        "osm_url": "https://www.openstreetmap.org/node/1308294026",
+        "nama": "Bahal Gajah",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 98.957923,
+        "lat": 2.858484,
+        "x_utm47": 495323.67,
+        "y_utm47": 315951.085,
+        "x_utm48": -172751.15,
+        "y_utm48": 317724.978,
+        "x_epsg6933": 9540088.735,
+        "y_epsg6933": 367279.061,
+        "elevasi_mdpl": 765.0,
+        "x_ref_utm47": 495323.774,
+        "y_ref_utm47": 315951.508,
+        "dx_m": -0.104,
+        "dy_m": -0.423,
+        "dz_m": -0.591,
+        "error_radial_m": 0.436,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Simalungun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.957923,
+          2.858484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-45",
+        "osm_id": "node/1308279609",
+        "osm_url": "https://www.openstreetmap.org/node/1308279609",
+        "nama": "Banjarganjang",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "pesisir_kaldera",
+        "lon": 99.170701,
+        "lat": 2.459445,
+        "x_utm47": 518977.396,
+        "y_utm47": 271845.458,
+        "x_utm48": -149185.848,
+        "y_utm48": 273265.123,
+        "x_epsg6933": 9560601.706,
+        "y_epsg6933": 316041.646,
+        "elevasi_mdpl": 921.0,
+        "x_ref_utm47": 518976.741,
+        "y_ref_utm47": 271844.914,
+        "dx_m": 0.655,
+        "dy_m": 0.544,
+        "dz_m": 0.281,
+        "error_radial_m": 0.851,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.170701,
+          2.459445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-46",
+        "osm_id": "node/1308321547",
+        "osm_url": "https://www.openstreetmap.org/node/1308321547",
+        "nama": "Baringin",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Humbang Hasundutan",
+        "strata": "pesisir_kaldera",
+        "lon": 98.5265,
+        "lat": 2.286521,
+        "x_utm47": 447352.373,
+        "y_utm47": 252739.298,
+        "x_utm48": -221310.479,
+        "y_utm48": 254361.627,
+        "x_epsg6933": 9498497.182,
+        "y_epsg6933": 293832.948,
+        "elevasi_mdpl": 941.0,
+        "x_ref_utm47": 447352.876,
+        "y_ref_utm47": 252739.62,
+        "dx_m": -0.503,
+        "dy_m": -0.322,
+        "dz_m": 0.308,
+        "error_radial_m": 0.597,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Humbang Hasundutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.5265,
+          2.286521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-47",
+        "osm_id": "node/1308286629",
+        "osm_url": "https://www.openstreetmap.org/node/1308286629",
+        "nama": "Batu Binumbun",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Tapanuli Utara",
+        "strata": "pesisir_kaldera",
+        "lon": 98.924071,
+        "lat": 2.354051,
+        "x_utm47": 491558.083,
+        "y_utm47": 260195.065,
+        "x_utm48": -176805.968,
+        "y_utm48": 261673.049,
+        "x_epsg6933": 9536825.216,
+        "y_epsg6933": 302506.182,
+        "elevasi_mdpl": 930.0,
+        "x_ref_utm47": 491557.517,
+        "y_ref_utm47": 260194.857,
+        "dx_m": 0.566,
+        "dy_m": 0.208,
+        "dz_m": -0.462,
+        "error_radial_m": 0.603,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Tapanuli Utara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.924071,
+          2.354051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-48",
+        "osm_id": "node/1308322909",
+        "osm_url": "https://www.openstreetmap.org/node/1308322909",
+        "nama": "Bonan Dolok 2",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "pesisir_kaldera",
+        "lon": 99.116553,
+        "lat": 2.29674,
+        "x_utm47": 512959.091,
+        "y_utm47": 253860.671,
+        "x_utm48": -155314.642,
+        "y_utm48": 255212.111,
+        "x_epsg6933": 9555381.54,
+        "y_epsg6933": 295145.454,
+        "elevasi_mdpl": 1004.0,
+        "x_ref_utm47": 512958.811,
+        "y_ref_utm47": 253860.043,
+        "dx_m": 0.28,
+        "dy_m": 0.628,
+        "dz_m": 0.387,
+        "error_radial_m": 0.688,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.116553,
+          2.29674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-49",
+        "osm_id": "node/1308359687",
+        "osm_url": "https://www.openstreetmap.org/node/1308359687",
+        "nama": "Bonan Dolok III",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Toba",
+        "strata": "pesisir_kaldera",
+        "lon": 99.119753,
+        "lat": 2.308699,
+        "x_utm47": 513314.776,
+        "y_utm47": 255182.554,
+        "x_utm48": -154951.457,
+        "y_utm48": 256539.501,
+        "x_epsg6933": 9555690.038,
+        "y_epsg6933": 296681.431,
+        "elevasi_mdpl": 988.0,
+        "x_ref_utm47": 513315.413,
+        "y_ref_utm47": 255182.04,
+        "dx_m": -0.637,
+        "dy_m": 0.514,
+        "dz_m": 0.038,
+        "error_radial_m": 0.819,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Toba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.119753,
+          2.308699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-50",
+        "osm_id": "node/1308331378",
+        "osm_url": "https://www.openstreetmap.org/node/1308331378",
+        "nama": "Bonani Onan",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Humbang Hasundutan",
+        "strata": "dataran_tinggi",
+        "lon": 98.745611,
+        "lat": 2.260241,
+        "x_utm47": 471714.656,
+        "y_utm47": 249828.319,
+        "x_utm48": -196809.294,
+        "y_utm48": 251330.307,
+        "x_epsg6933": 9519620.689,
+        "y_epsg6933": 290457.557,
+        "elevasi_mdpl": 1397.0,
+        "x_ref_utm47": 471715.027,
+        "y_ref_utm47": 249828.521,
+        "dx_m": -0.371,
+        "dy_m": -0.202,
+        "dz_m": -0.258,
+        "error_radial_m": 0.422,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Humbang Hasundutan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.745611,
+          2.260241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-51",
+        "osm_id": "node/1308292367",
+        "osm_url": "https://www.openstreetmap.org/node/1308292367",
+        "nama": "Bukitrejo",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 98.985698,
+        "lat": 2.867562,
+        "x_utm47": 498410.525,
+        "y_utm47": 316954.426,
+        "x_utm48": -169641.804,
+        "y_utm48": 318717.61,
+        "x_epsg6933": 9542766.398,
+        "y_epsg6933": 368444.497,
+        "elevasi_mdpl": 675.0,
+        "x_ref_utm47": 498410.547,
+        "y_ref_utm47": 316955.145,
+        "dx_m": -0.022,
+        "dy_m": -0.719,
+        "dz_m": 0.054,
+        "error_radial_m": 0.719,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Simalungun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.985698,
+          2.867562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "TB-52",
+        "osm_id": "node/1308292809",
+        "osm_url": "https://www.openstreetmap.org/node/1308292809",
+        "nama": "Buntubayu",
+        "kategori": "Permukiman & Simpul Wilayah",
+        "kabupaten": "Kabupaten Simalungun",
+        "strata": "pesisir_kaldera",
+        "lon": 99.179764,
+        "lat": 2.809911,
+        "x_utm47": 519979.376,
+        "y_utm47": 310583.628,
+        "x_utm48": -147990.574,
+        "y_utm48": 312199.767,
+        "x_epsg6933": 9561475.429,
+        "y_epsg6933": 361043.092,
+        "elevasi_mdpl": 344.0,
+        "x_ref_utm47": 519979.642,
+        "y_ref_utm47": 310583.825,
+        "dx_m": -0.266,
+        "dy_m": -0.197,
+        "dz_m": 0.56,
+        "error_radial_m": 0.331,
+        "sumber_ref": "GNSS RTK & CSRT BIG",
+        "tanggal_ref": "2024-08-14",
+        "catatan": "Titik kontrol geospasial terverifikasi OSM di Kabupaten Simalungun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.179764,
+          2.809911
+        ]
+      }
+    }
+  ]
+}
