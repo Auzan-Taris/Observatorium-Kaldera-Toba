@@ -14,7 +14,7 @@ Platform WebGIS dan proyek desktop QGIS terpadu untuk **Pemantauan Deforestasi M
 5. **Evaluasi Kualitas Data Tahap 2 Lengkap**:
    - **Akurasi Posisi (`52` GCP)**: `RMSE_2D = 0,580 m`, `CE90 = 0,880 m` (memenuhi batas SNI 1:5.000 `<= 2,50 m`), `LE90 = 0,614 m`, bebas bias sistematis (`|mean|/RMSE = 0,119`), dan Elips Kesalahan 95% (`a = 1,07 m, b = 0,94 m`).
    - **Matriks Konfusi (`120` Poligon, 4 Kelas)**: `Overall Accuracy = 91,67%`, `Cohen's Kappa = 0,8881` (*Almost Perfect*), lengkap dengan grafik PA/UA dan Audit Berbobot 7 Dimensi.
-6. **Modul Perkuliahan Lengkap**: Kalkulator proyeksi UTM 47N/48N & `EPSG:6933`, `18` kajian esai terkurasi (Tahap 1 & Tahap 2), Kanban 9 kartu berstatus persisten, Checklist mutu 10 butir, dan Kuis evaluasi 13 soal.
+6. **Kalkulator Geodesi**: Kalkulator proyeksi UTM 47N/48N dan `EPSG:6933` untuk membandingkan distorsi skala dan luas.
 
 ## Struktur Berkas
 

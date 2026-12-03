@@ -45,8 +45,6 @@
         <button class="nav-btn active" data-tab="peta" type="button"><svg><use href="#ic-map"/></svg><span>Peta Observatorium</span></button>
         <button class="nav-btn" data-tab="geodesi" type="button"><svg><use href="#ic-compass"/></svg><span>Analisis Geodesi</span></button>
         <button class="nav-btn" data-tab="kualitas" type="button"><svg><use href="#ic-shield"/></svg><span>Audit Kualitas Data</span></button>
-        <button class="nav-btn" data-tab="esai" type="button"><svg><use href="#ic-book"/></svg><span>Soal Esai (18 Soal)</span></button>
-        <button class="nav-btn" data-tab="evaluasi" type="button"><svg><use href="#ic-check"/></svg><span>Kanban &amp; Kuis (13 Soal)</span></button>
         <button class="nav-btn" data-tab="unduh" type="button"><svg><use href="#ic-download"/></svg><span>Dataset &amp; QGIS</span></button>
       </nav>
 
@@ -344,56 +342,6 @@
               <tbody id="gcp-tbody"></tbody>
             </table>
           </div>
-        </div>
-      </section>
-
-      <!-- TAB 4: ESSAYS (18 QUESTIONS: 9 STAGE 1 + 9 STAGE 2) -->
-      <section class="tab-panel" id="tab-esai">
-        <div class="card mb-16">
-          <div class="flex-between">
-            <div>
-              <h2>Kumpulan Kajian Esai Konseptual &amp; Analisis (18 Butir)</h2>
-              <p class="muted-sm">Mencakup seluruh soal Tahap 1 (WebGIS, Leaflet, SDG 9, 11 &amp; 15) serta Tahap 2 (Akurasi Posisi RMSE/CE90, Kappa, Topologi, dan Audit 7 Dimensi).</p>
-            </div>
-            <div class="filter-pills" id="essay-filter-bar">
-              <button type="button" class="pill-btn active" data-efilter="ALL">Semua (18)</button>
-              <button type="button" class="pill-btn" data-efilter="Tahap 1">Tahap 1: WebGIS &amp; SDG (9)</button>
-              <button type="button" class="pill-btn" data-efilter="Tahap 2">Tahap 2: Kualitas Data (9)</button>
-            </div>
-          </div>
-        </div>
-        <div id="essays-container" class="essay-grid"></div>
-      </section>
-
-      <!-- TAB 5: KANBAN, CHECKLIST & QUIZ -->
-      <section class="tab-panel" id="tab-evaluasi">
-        <div class="section-grid-2 mb-16">
-          <div class="card">
-            <h2>Papan Kanban Proyek &amp; Progres SDG (9 Kartu)</h2>
-            <p class="muted-sm">Klik tombol status pada setiap kartu untuk memindahkan progres tugas (tersimpan otomatis di browser).</p>
-            <div id="kanban-progress-wrap" class="progress-bars"></div>
-            <div id="kanban-board" class="kanban-grid"></div>
-          </div>
-          <div class="card">
-            <h2>Checklist Kendali Mutu Tahap 2 (10 Butir)</h2>
-            <p class="muted-sm">Verifikasi kesiapan berkas pengumpulan dosen dan publikasi GitHub Pages.</p>
-            <div id="checklist-wrap" class="checklist-stack"></div>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="flex-between mb-12">
-            <div>
-              <h2>Kuis Evaluasi WebGIS &amp; Kualitas Data Spasial (13 Soal)</h2>
-              <p class="muted-sm">Menggabungkan 5 soal arsitektur WebGIS (Tahap 1) dan 8 soal statistik kualitas geospasial (Tahap 2).</p>
-            </div>
-            <div class="quiz-actions">
-              <span id="quiz-score-badge" class="badge-neutral">Belum Dinilai</span>
-              <button id="btn-grade-quiz" type="button" class="btn-primary">Periksa Jawaban</button>
-              <button id="btn-reset-quiz" type="button" class="btn-outline">Ulangi</button>
-            </div>
-          </div>
-          <div id="quiz-container" class="quiz-grid"></div>
         </div>
       </section>
 
