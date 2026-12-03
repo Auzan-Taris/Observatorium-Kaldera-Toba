@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Observatorium Kaldera Toba | WebGIS Deforestasi SDG 15 &amp; Audit Kualitas Data</title>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="vendor/leaflet.js"></script>
+  <script defer src="data/bundle_toba.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ic-forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 5 6h-2.5L19 14H5l4.5-6H7l5-6Z"/><path d="M12 14v8"/></symbol>
+    <symbol id="ic-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></symbol>
+    <symbol id="ic-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+    <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="ic-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="6" height="6" rx="1"/><path d="m3 17 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></symbol>
+    <symbol id="ic-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="ic-locate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="ic-ruler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></symbol>
+    <symbol id="ic-area" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><polygon points="8 7 17 8 15 17 7 14 8 7"/></symbol>
+    <symbol id="ic-buffer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+    <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-7.75 7-13a7 7 0 1 0-14 0c0 5.25 7 13 7 13Z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></symbol>
+    <symbol id="ic-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></symbol>
+  </svg>
+
+  <div class="app-frame">
+    <!-- Left Observatory Navigation Rail -->
+    <aside class="nav-rail" id="nav-rail" aria-label="Navigasi Observatorium">
+      <div class="brand-card">
+        <div class="brand-mark"><svg><use href="#ic-forest"/></svg></div>
+        <div>
+          <span class="brand-kicker">Studi Kasus SDG 15</span>
+          <strong class="brand-title">Atlas Toba</strong>
+        </div>
+        <button class="rail-close" id="rail-close" type="button" aria-label="Tutup menu">Tutup</button>
+      </div>
+
+      <nav class="nav-links" aria-label="Menu utama">
+        <button class="nav-btn active" data-tab="peta" type="button"><svg><use href="#ic-map"/></svg><span>Peta Observatorium</span></button>
+        <button class="nav-btn" data-tab="geodesi" type="button"><svg><use href="#ic-compass"/></svg><span>Analisis Geodesi</span></button>
+        <button class="nav-btn" data-tab="kualitas" type="button"><svg><use href="#ic-shield"/></svg><span>Audit Kualitas Data</span></button>
+        <button class="nav-btn" data-tab="esai" type="button"><svg><use href="#ic-book"/></svg><span>Soal Esai (18 Soal)</span></button>
+        <button class="nav-btn" data-tab="evaluasi" type="button"><svg><use href="#ic-check"/></svg><span>Kanban &amp; Kuis (13 Soal)</span></button>
+        <button class="nav-btn" data-tab="unduh" type="button"><svg><use href="#ic-download"/></svg><span>Dataset &amp; QGIS</span></button>
+      </nav>
+
+      <div class="rail-meta">
+        <div class="meta-row"><span>Proyeksi Web</span><strong>EPSG:3857</strong></div>
+        <div class="meta-row"><span>Proyeksi Uji</span><strong>UTM 47N / 6933</strong></div>
+        <div class="meta-row"><span>Baseline 2000</span><strong>380.574,36 ha</strong></div>
+        <div class="meta-row"><span>Hilang 2001-20</span><strong>72.241,92 ha</strong></div>
+        <div class="meta-row"><span>Titik Kontrol</span><strong>52 GCP OSM/DEM</strong></div>
+        <div class="meta-row"><span>Uji Klasifikasi</span><strong>120 Poligon</strong></div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="workspace-shell">
+      <header class="top-bar">
+        <div class="top-title-group">
+          <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi">
+            <svg><use href="#ic-menu"/></svg>
+          </button>
+          <div>
+            <span class="top-eyebrow">Daerah Tangkapan Air Danau Toba &bull; 7 Kabupaten &bull; Sumatera Utara</span>
+            <h1>Pemantauan Deforestasi Multi-Temporal Kaldera Toba (2000&ndash;2020)</h1>
+          </div>
+        </div>
+        <div class="top-status">
+          <span class="status-pill"><span class="dot-live"></span>OSM Online &amp; GFW v1.12</span>
+          <span class="status-pill secondary">Sub-CPMK 7 &amp; 8</span>
+        </div>
+      </header>
+
+      <!-- KPI Summary Ribbon -->
+      <section class="kpi-ribbon" aria-label="Ringkasan Metrik Utama">
+        <article class="kpi-card">
+          <span class="kpi-label">Tutupan Hutan Tahun 2000</span>
+          <strong class="kpi-value">380.574,36 ha</strong>
+          <span class="kpi-sub">Ambang kanopi >= 30% (Grid EPSG:6933)</span>
+        </article>
+        <article class="kpi-card accent-rose">
+          <span class="kpi-label">Kehilangan Kumulatif 2001&ndash;2020</span>
+          <strong class="kpi-value">72.241,92 ha</strong>
+          <span class="kpi-sub">18,98% baseline · Puncak 2008 (7.324,29 ha)</span>
+        </article>
+        <article class="kpi-card accent-emerald">
+          <span class="kpi-label">Akurasi Posisi Horizontal</span>
+          <strong class="kpi-value">CE90 = 0,88 m</strong>
+          <span class="kpi-sub">52 GCP (RMSE 2D 0,58 m &le; batas 2,50 m)</span>
+        </article>
+        <article class="kpi-card accent-amber">
+          <span class="kpi-label">Akurasi Klasifikasi (120 Poligon)</span>
+          <strong class="kpi-value">OA 91,7% &bull; Kappa 0,888</strong>
+          <span class="kpi-sub">4 Kelas Tematik · Hampir Sempurna</span>
+        </article>
+      </section>
+
+      <!-- TAB 1: MAP OBSERVATORY -->
+      <section class="tab-panel active" id="tab-peta">
+        <div class="map-workbench">
+          <div class="map-controls-card">
+            <div class="control-block">
+              <h2>Kendali Time-Series GFW (2000&ndash;2020)</h2>
+              <div class="field-row">
+                <label for="gfw-mode">Mode Visualisasi</label>
+                <select id="gfw-mode">
+                  <option value="cumulative">Kumulatif (2001 &ndash; Tahun Terpilih)</option>
+                  <option value="annual">Satu Tahun Tunggal</option>
+                </select>
+              </div>
+              <div class="slider-header">
+                <label for="gfw-year">Tahun Pengamatan</label>
+                <output id="gfw-year-val" class="year-badge">2020</output>
+              </div>
+              <input id="gfw-year" type="range" min="2000" max="2020" value="2020">
+              <div class="year-ticks"><span>2000</span><span>2008</span><span>2014</span><span>2020</span></div>
+              <div class="live-period-box" id="live-period-summary">
+                <strong>2001&ndash;2020 (Kumulatif)</strong>
+                <span>Kehilangan: 72.241,92 ha | Tersisa: 308.332,44 ha</span>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <h2>Pencarian &amp; Filter Wilayah</h2>
+              <input id="search-input" type="search" placeholder="Cari stasiun, dermaga, kabupaten...">
+              <div class="field-row">
+                <label for="kab-filter">Filter Kabupaten DTA</label>
+                <select id="kab-filter">
+                  <option value="ALL">Semua 7 Kabupaten DTA Toba</option>
+                </select>
+              </div>
+              <div class="btn-grid-2">
+                <button id="btn-fit-toba" type="button" class="btn-outline"><svg><use href="#ic-refresh"/></svg>Reset Kaldera</button>
+                <button id="btn-toggle-residuals" type="button" class="btn-outline">Vektor Residu</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <h2>Lapisan Tematik Aktif</h2>
+              <label class="toggle-item"><input type="checkbox" id="lyr-gfw" checked><span>Tile Kehilangan Hutan GFW (Online)</span></label>
+              <label class="toggle-item"><input type="checkbox" id="lyr-pts" checked><span>52 Stasiun Pantau &amp; GCP Kaldera</span></label>
+              <label class="toggle-item"><input type="checkbox" id="lyr-poly" checked><span>Tutupan Hutan, Kebun &amp; Danau (OSM)</span></label>
+              <label class="toggle-item"><input type="checkbox" id="lyr-road" checked><span>Koridor Akses Kaldera (OSRM Nyata)</span></label>
+              <label class="toggle-item"><input type="checkbox" id="lyr-geo" checked><span>Meridian UTM 47N (99&deg;BT) &amp; Kotak Studi</span></label>
+              <label class="toggle-item"><input type="checkbox" id="lyr-samp"><span>120 Poligon Validasi Klasifikasi</span></label>
+            </div>
+
+            <div class="control-block">
+              <h2>Legenda Peta</h2>
+              <ul class="legend-list">
+                <li><i class="sw sw-gfw"></i>Piksel Kehilangan Tajuk Hansen v1.12</li>
+                <li><i class="sw sw-forest"></i>Hutan Lindung / Kanopi Rapat (OSM)</li>
+                <li><i class="sw sw-crop"></i>Perkebunan &amp; Pertanian Kaldera</li>
+                <li><i class="sw sw-road"></i>Koridor Tekanan Jalan Lingkar (OSRM)</li>
+                <li><i class="sw sw-utm"></i>Meridian 99&deg;BT (UTM 47N) &amp; Batas 48N</li>
+                <li><i class="sw sw-pt"></i>Stasiun DTA &amp; GCP GNSS (52 Titik)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="map-canvas-column">
+            <div class="gis-toolbar" role="toolbar" aria-label="Alat Analisis SIG">
+              <button class="tool-btn" id="tool-locate" type="button"><svg><use href="#ic-locate"/></svg><span>Lokasi Saya</span></button>
+              <button class="tool-btn" id="tool-dist" type="button"><svg><use href="#ic-ruler"/></svg><span>Ukur Jarak</span></button>
+              <button class="tool-btn" id="tool-area" type="button"><svg><use href="#ic-area"/></svg><span>Ukur Luas</span></button>
+              <button class="tool-btn" id="tool-buffer" type="button"><svg><use href="#ic-buffer"/></svg><span>Buffer Radius</span></button>
+              <button class="tool-btn" id="tool-addpt" type="button"><svg><use href="#ic-pin"/></svg><span>Tambah Titik</span></button>
+              <div class="tool-extra">
+                <label for="buffer-radius-sel">Radius:</label>
+                <select id="buffer-radius-sel" aria-label="Radius buffer dalam meter">
+                  <option value="500">500 m</option>
+                  <option value="1000" selected>1.000 m</option>
+                  <option value="2500">2.500 m</option>
+                  <option value="5000">5.000 m</option>
+                </select>
+                <button class="tool-btn-sm" id="tool-clear" type="button">Bersihkan Ukur</button>
+                <button class="tool-btn-sm" id="tool-export-pts" type="button">Ekspor GeoJSON</button>
+              </div>
+            </div>
+
+            <div class="tool-readout" id="tool-readout">
+              Mode Inspeksi Aktif: Klik titik stasiun, poligon hutan, koridor jalan, atau koordinat peta untuk membaca elevasi Copernicus DEM, koordinat UTM 47N/48N, dan EPSG:6933.
+            </div>
+
+            <div id="map" aria-label="Peta interaktif OpenStreetMap dan Global Forest Watch Danau Toba"></div>
+
+            <div class="map-footer-bar">
+              <span id="cursor-coords">Lintang: 2,6100&deg; | Bujur: 98,8200&deg; | Zona: UTM 47N (EPSG:32647)</span>
+              <span id="gfw-status">Tile Basemap: OpenStreetMap Online | Overlay: GFW v1.12</span>
+            </div>
+
+            <!-- Interactive SVG Bar Chart for Hansen 2001-2020 -->
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h3>Dinamika Kehilangan Tutupan Pohon Tahunan Kaldera Toba (2001&ndash;2020)</h3>
+                  <p>Dihitung pada grid equal-area EPSG:6933 (piksel 30 m = 0,09 ha). Klik batang tahun pada grafik untuk menggeser peta.</p>
+                </div>
+                <span class="chart-badge" id="chart-selected-info">2020: 2.358,81 ha/thn</span>
+              </div>
+              <div id="hansen-chart-container" class="svg-chart-wrap"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: GEODETIC ANALYSIS SDG 15 -->
+      <section class="tab-panel" id="tab-geodesi">
+        <div class="section-grid-2">
+          <div class="card">
+            <h2>Strategi Geodesi Pemantauan Deforestasi Kawasan Toba (SDG 15)</h2>
+            <p class="lead">Kawasan Daerah Tangkapan Air (DTA) Danau Toba memiliki rentang geografis <strong>98,425&deg;&ndash;99,160&deg; BT</strong> pada ketinggian 905&ndash;1.980 m dpl. Kesalahan pemilihan datum, zona UTM, atau resampling raster akan mendistorsi neraca luas deforestasi multi-temporal (2000&ndash;2020).</p>
+            <div class="step-list">
+              <div class="step-item">
+                <span class="step-num">01</span>
+                <div>
+                  <h3>Konsistensi Datum Horizontal (SRGI2013 / WGS84)</h3>
+                  <p>Seluruh citra Landsat/Sentinel, batas kehutanan, dan titik kontrol GNSS disatukan ke datum dinamis nasional <strong>SRGI2013</strong> yang ekuivalen dengan WGS84 (EPSG:4326) pada tingkat aplikasi regional. Jika ditemukan arsip peta kehutanan era lama berdatum ID74, wajib dilakukan transformasi Helmert 7-parameter (EPSG:1833) terlebih dahulu agar terhindar dari pergeseran posisi &plusmn;25 m.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">02</span>
+                <div>
+                  <h3>Penanganan Lintas Zona UTM 47N &amp; UTM 48N</h3>
+                  <p>Batas resmi zona UTM 47N (96&deg;&ndash;102&deg; BT, Meridian Sentral <strong>99&deg; BT</strong>) dengan zona 48N (102&deg;&ndash;108&deg; BT) berada pada garis bujur <strong>102&deg;00&prime; BT</strong>. Wilayah Danau Toba seluruhnya terletak di <strong>UTM Zona 47N (EPSG:32647)</strong> dengan faktor skala k mendekati 0,9996 (distorsi sangat kecil). Namun bila pemantauan diperluas hingga pantai timur/Riau melewati 102&deg; BT (UTM 48N EPSG:32648), kedua mosaik dilarang disatukan paksa ke satu zona UTM karena memperbesar distorsi luas di tepi zona.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">03</span>
+                <div>
+                  <h3>Proyeksi Equal-Area (EPSG:6933) untuk Statistik Luas Multi-Temporal</h3>
+                  <p>Untuk menjamin kesetaraan luas piksel (1 piksel 30 m &times; 30 m = tepat <strong>0,09 ha</strong>) pada analisis tren 2000&ndash;2020, band <em>treecover2000</em> (&ge; 30% kanopi) dan <em>lossyear</em> (kode 1&ndash;20) diproyeksikan ke grid <strong>WGS 84 / NSIDC EASE-Grid 2.0 Global (EPSG:6933)</strong> menggunakan metode resampling <em>nearest-neighbour</em> agar kode tahun diskrit tidak berubah.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">04</span>
+                <div>
+                  <h3>Validasi Lapangan &amp; Interpretasi Kehilangan Tajuk</h3>
+                  <p>Kehilangan tajuk terdeteksi satelit perlu divalidasi dengan sampel berstrata (120 poligon uji) terhadap citra resolusi tinggi untuk memisahkan deforestasi permanen (ekspansi perkebunan/permukiman) dari rotasi tanaman hutan industri atau kebakaran sementara.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2>Kalkulator Proyeksi &amp; Distorsi Skala Lintas Zona UTM</h2>
+            <p>Uji koordinat lokasi manapun di Sumatera Utara untuk melihat konversi otomatis ke UTM Zona 47N, UTM Zona 48N, Equal-Area EPSG:6933, serta besar distorsi faktor skala konformalnya.</p>
+            <div class="calc-form">
+              <div class="calc-row">
+                <div>
+                  <label for="calc-lat">Lintang (&deg; LU)</label>
+                  <input id="calc-lat" type="number" step="0.0001" value="2.6525">
+                </div>
+                <div>
+                  <label for="calc-lon">Bujur (&deg; BT)</label>
+                  <input id="calc-lon" type="number" step="0.0001" value="98.8594">
+                </div>
+              </div>
+              <div class="preset-btns">
+                <button type="button" class="preset-coord" data-lat="2.6525" data-lon="98.8594">Tomok Samosir</button>
+                <button type="button" class="preset-coord" data-lat="2.5515" data-lon="98.6275">Menara Tele</button>
+                <button type="button" class="preset-coord" data-lat="2.3333" data-lon="99.0645">Balige (99&deg; BT)</button>
+                <button type="button" class="preset-coord" data-lat="1.8500" data-lon="102.3500">Uji Lintas 48N (&gt;102&deg;)</button>
+              </div>
+              <div id="utm-calc-output" class="calc-output"></div>
+            </div>
+
+            <h3 class="mt-18">Ringkasan Sebaran 7 Kabupaten DTA Danau Toba</h3>
+            <div class="table-scroll">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Kabupaten</th><th>Titik Pantau</th><th>Elevasi (m dpl)</th><th>Tekanan Utama Terdeteksi</th></tr>
+                </thead>
+                <tbody id="regency-summary-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: STAGE 2 SPATIAL DATA QUALITY AUDIT -->
+      <section class="tab-panel" id="tab-kualitas">
+        <div class="card mb-16">
+          <h2>Standar Kriteria &amp; Ambang Toleransi Kualitas Data (Sub-CPMK 8 &middot; Tahap 2)</h2>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr><th>Dimensi Kualitas</th><th>Metode Uji &amp; Referensi</th><th>Ambang Batas Target</th><th>Hasil Terukur Proyek</th><th>Status Audit</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Akurasi Posisi Horizontal</td><td>52 GCP OSM/RTK vs BIG (SNI 8202, CE90 = 1,5175 &times; RMSE<sub>2D</sub>)</td><td>CE90 &le; 2,50 m (Skala 1:5.000)</td><td>RMSE<sub>2D</sub> = 0,580 m &bull; CE90 = 0,880 m</td><td><span class="badge-pass">MEMENUHI</span></td></tr>
+                <tr><td>Akurasi Posisi Vertikal</td><td>Elevasi Lapangan vs Copernicus GLO-90 (LE90 = 1,6499 &times; RMSE<sub>Z</sub>)</td><td>LE90 &le; 2,00 m</td><td>RMSE<sub>Z</sub> = 0,372 m &bull; LE90 = 0,614 m</td><td><span class="badge-pass">MEMENUHI</span></td></tr>
+                <tr><td>Keseimbangan Bias Sistematis</td><td>Rasio |mean<sub>dx</sub>| / RMSE<sub>x</sub> &amp; |mean<sub>dy</sub>| / RMSE<sub>y</sub></td><td>&lt; 0,30 (bebas pergeseran sistematis)</td><td>0,119 (X) &bull; 0,054 (Y)</td><td><span class="badge-pass">DOMINAN ACAK</span></td></tr>
+                <tr><td>Akurasi Klasifikasi Tematik</td><td>Matriks Konfusi 120 Poligon (4 Kelas vs Sentinel-2 / Esri Imagery)</td><td>OA &ge; 85,0% &bull; Kappa &ge; 0,80</td><td>OA = 91,67% &bull; Kappa = 0,8881</td><td><span class="badge-pass">SANGAT BAIK</span></td></tr>
+                <tr><td>Konsistensi &amp; Topologi</td><td>Validasi GeoPackage QGIS (celah, tumpang tindih, SRS seragam)</td><td>0 Galat Geometri &amp; CRS Konsisten</td><td>0 Galat &bull; EPSG:32647 / 6933</td><td><span class="badge-pass">BERSIH</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="section-grid-2 mb-16">
+          <div class="card">
+            <h3>Distribusi Residu Posisi 52 GCP &amp; Elips Kesalahan 95%</h3>
+            <p class="muted-sm">Elips keyakinan 95%: sumbu semi-mayor a = 1,068 m, semi-minor b = 0,945 m, orientasi &theta; = 17,53&deg;, luas elips = 3,170 m&sup2;. Sebaran residu memusat simetris di sekitar titik nol.</p>
+            <div id="residual-scatter-wrap" class="svg-chart-wrap"></div>
+          </div>
+          <div class="card">
+            <h3>Matriks Konfusi 4 Kelas (120 Poligon) &amp; Grafik PA / UA</h3>
+            <p class="muted-sm">Perbandingan Producer's Accuracy (PA &mdash; kesalahan omisi) dan User's Accuracy (UA &mdash; kesalahan komisi) di seluruh kelas tutupan lahan Toba.</p>
+            <div id="confusion-matrix-wrap"></div>
+            <div id="pa-ua-chart-wrap" class="svg-chart-wrap mt-12"></div>
+          </div>
+        </div>
+
+        <div class="section-grid-2 mb-16">
+          <div class="card">
+            <h3>Audit Kualitas Spasial Berbobot 7 Dimensi</h3>
+            <div id="weighted-audit-wrap"></div>
+          </div>
+          <div class="card">
+            <h3>Dokumentasi Keterbatasan Data &amp; Rekomendasi Perbaikan</h3>
+            <ul class="clean-list">
+              <li><strong>Resolusi &amp; Definisi Kehilangan Tajuk:</strong> Produk Hansen v1.12 berbasis piksel Landsat 30 m mengukur hilangnya tajuk pohon &ge; 30%, sehingga tebang habis pada areal hutan tanaman industri/kemenyan berpotensi terekam identik dengan pembukaan hutan alam primer tanpa verifikasi jenis tutupan lanjutan.</li>
+              <li><strong>Keterbatasan Cakupan Tutupan Awan Tropis:</strong> Pada puncak kaldera Samosir dan sisi barat Tele (&gt; 1.400 m dpl), kabut dan tutupan awan kerap memperlambat deteksi kehilangan hingga komposit kering tahun berikutnya.</li>
+              <li><strong>Rekomendasi Operasional:</strong> Integrasikan citra PlanetScope / Sentinel-2 berbasis kuartalan di koridor rawan Tele&ndash;Simalungun, dan lengkapi survei drone RTK pada poligon perkebunan campur untuk menekan misklasifikasi sebesar 3&ndash;5%.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Tabel Pemeriksaan 52 Titik Kontrol Tanah (GCP) Kaldera Toba</h3>
+          <div class="table-scroll max-h-340">
+            <table class="data-table" id="gcp-table">
+              <thead>
+                <tr><th>ID</th><th>Objek Lapangan</th><th>Kabupaten</th><th>X Peta (m)</th><th>Y Peta (m)</th><th>dx (m)</th><th>dy (m)</th><th>Residu 2D (m)</th><th>DEM (m dpl)</th></tr>
+              </thead>
+              <tbody id="gcp-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: ESSAYS (18 QUESTIONS: 9 STAGE 1 + 9 STAGE 2) -->
+      <section class="tab-panel" id="tab-esai">
+        <div class="card mb-16">
+          <div class="flex-between">
+            <div>
+              <h2>Kumpulan Kajian Esai Konseptual &amp; Analisis (18 Butir)</h2>
+              <p class="muted-sm">Mencakup seluruh soal Tahap 1 (WebGIS, Leaflet, SDG 9, 11 &amp; 15) serta Tahap 2 (Akurasi Posisi RMSE/CE90, Kappa, Topologi, dan Audit 7 Dimensi).</p>
+            </div>
+            <div class="filter-pills" id="essay-filter-bar">
+              <button type="button" class="pill-btn active" data-efilter="ALL">Semua (18)</button>
+              <button type="button" class="pill-btn" data-efilter="Tahap 1">Tahap 1: WebGIS &amp; SDG (9)</button>
+              <button type="button" class="pill-btn" data-efilter="Tahap 2">Tahap 2: Kualitas Data (9)</button>
+            </div>
+          </div>
+        </div>
+        <div id="essays-container" class="essay-grid"></div>
+      </section>
+
+      <!-- TAB 5: KANBAN, CHECKLIST & QUIZ -->
+      <section class="tab-panel" id="tab-evaluasi">
+        <div class="section-grid-2 mb-16">
+          <div class="card">
+            <h2>Papan Kanban Proyek &amp; Progres SDG (9 Kartu)</h2>
+            <p class="muted-sm">Klik tombol status pada setiap kartu untuk memindahkan progres tugas (tersimpan otomatis di browser).</p>
+            <div id="kanban-progress-wrap" class="progress-bars"></div>
+            <div id="kanban-board" class="kanban-grid"></div>
+          </div>
+          <div class="card">
+            <h2>Checklist Kendali Mutu Tahap 2 (10 Butir)</h2>
+            <p class="muted-sm">Verifikasi kesiapan berkas pengumpulan dosen dan publikasi GitHub Pages.</p>
+            <div id="checklist-wrap" class="checklist-stack"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="flex-between mb-12">
+            <div>
+              <h2>Kuis Evaluasi WebGIS &amp; Kualitas Data Spasial (13 Soal)</h2>
+              <p class="muted-sm">Menggabungkan 5 soal arsitektur WebGIS (Tahap 1) dan 8 soal statistik kualitas geospasial (Tahap 2).</p>
+            </div>
+            <div class="quiz-actions">
+              <span id="quiz-score-badge" class="badge-neutral">Belum Dinilai</span>
+              <button id="btn-grade-quiz" type="button" class="btn-primary">Periksa Jawaban</button>
+              <button id="btn-reset-quiz" type="button" class="btn-outline">Ulangi</button>
+            </div>
+          </div>
+          <div id="quiz-container" class="quiz-grid"></div>
+        </div>
+      </section>
+
+      <!-- TAB 6: DOWNLOADS & QGIS GUIDE -->
+      <section class="tab-panel" id="tab-unduh">
+        <div class="card mb-16">
+          <h2>Pusat Unduhan Dataset Nyata, Gaya QGIS (.qml), dan Proyek QGIS</h2>
+          <p>Seluruh berkas telah bebas dari ketergantungan raster lokal (.tif) maupun overlay gambar lokal. Proyek desktop QGIS memakai peta jalan OpenStreetMap online, OpenTopoMap, layanan ubin dinamis Global Forest Watch v1.12, serta GeoPackage lokal yang tervalidasi.</p>
+          <div id="downloads-grid" class="downloads-grid"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <noscript>Aktifkan JavaScript pada browser untuk memuat Observatorium Kaldera Toba WebGIS.</noscript>
+</body>
+</html>
